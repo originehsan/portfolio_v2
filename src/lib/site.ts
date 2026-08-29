@@ -1,6 +1,5 @@
-// NOTE: ehsan_resume_sde_3x.pdf must be added to /public — it was not attached
-// to this change, so the file does not exist on disk yet. Add it before deploy.
-export const resumeUrl = "/ehsan_resume_sde_3x.pdf";
+export const resumeUrl =
+  "https://docs.google.com/document/d/13brcDbB0yvUIZmL468udNudI0ByzKFh29u5CmxxjuZY/edit?usp=sharing";
 
 export function getSiteUrl() {
   if (process.env.NEXT_PUBLIC_SITE_URL) {
