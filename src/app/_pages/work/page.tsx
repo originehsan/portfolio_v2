@@ -55,7 +55,7 @@ export async function generateWorkMetadata({
   const image = project.media
     ? { url: project.media.src, width: 1800, height: 1300, alt: project.media.alt }
     : {
-        url: "/og.png",
+        url: "/og.jpg",
         width: 1200,
         height: 630,
         alt: formatCopy(ui.work.caseStudyAlt, { title: project.title }),
